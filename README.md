@@ -34,6 +34,7 @@ Link frames to show navigation or interactions.
 Select the specific frame while generating code using Anima plugin.
 
 ## CODE:
+```
 FOR PAGE 1:
 <!DOCTYPE html>
 <html>
@@ -361,14 +362,16 @@ FOR PAGE 3:
   letter-spacing: 0;
   line-height: normal;
 }
+```
 
 
 ## OUTPUT:
 LAYOYUT 1:
-<img width="574" height="649" alt="image" src="https://github.com/user-attachments/assets/9681cde7-e8bf-4d28-a769-35c428b38a63" />
+<img width="650" height="663" alt="Screenshot 2026-12-12 202822" src="https://github.com/user-attachments/assets/34a21d82-71a9-4a84-9340-6e7a1f6bbaaf" />
+
 
 LAYOUT 2:
-<img width="574" height="649" alt="image" src="https://github.com/user-attachments/assets/d536f525-3e36-468d-9616-014e59fee650" />
+<img width="575" height="657" alt="Screenshot 2026-12-12 202831" src="https://github.com/user-attachments/assets/cd15b3e1-960a-4381-86ee-e49b7790272d" />
 
 LAYOUT 3:
 <img width="574" height="649" alt="Screenshot 2026-12-12 202839" src="https://github.com/user-attachments/assets/3493d11b-c7a6-4d01-bb20-886c7d9f32c5" />
